@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1e1e1e;
+    color: white;
+    margin: 0;
+    padding: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    height: 90vh;
+}
+
+.editor {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+textarea {
+    height: 100px;
+    background: #2d2d2d;
+    color: white;
+    border: none;
+    padding: 10px;
+    resize: none;
+}
+
+.preview {
+    width: 50%;
+    padding-left: 10px;
+}
+
+iframe {
+    width: 100%;
+    height: 80%;
+    background: white;
+}
